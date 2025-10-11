@@ -1,0 +1,14 @@
+artifact_uri: file:///home/hendrix/Niv5_polytechnique/Deep_learning/TP1/mlruns/0/420fa2ff74794bc082e60c46b6abe4fb/artifacts
+end_time: 1760027604495
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 420fa2ff74794bc082e60c46b6abe4fb
+run_name: RMSprop
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760027530014
+status: 3
+tags: []
+user_id: hendrix

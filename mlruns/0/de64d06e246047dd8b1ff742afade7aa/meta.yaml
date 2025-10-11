@@ -1,0 +1,14 @@
+artifact_uri: file:///home/hendrix/Niv5_polytechnique/Deep_learning/TP1/mlruns/0/de64d06e246047dd8b1ff742afade7aa/artifacts
+end_time: 1760027530009
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: de64d06e246047dd8b1ff742afade7aa
+run_name: SGD_with_momentum
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760027306294
+status: 3
+tags: []
+user_id: hendrix

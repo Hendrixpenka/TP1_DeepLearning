@@ -1,0 +1,14 @@
+artifact_uri: file:///home/hendrix/Niv5_polytechnique/Deep_learning/TP1/mlruns/0/9d8de4f1ba2842ca87821b151a1748b7/artifacts
+end_time: 1759724657061
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 9d8de4f1ba2842ca87821b151a1748b7
+run_name: melodic-wolf-797
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759724523962
+status: 3
+tags: []
+user_id: hendrix

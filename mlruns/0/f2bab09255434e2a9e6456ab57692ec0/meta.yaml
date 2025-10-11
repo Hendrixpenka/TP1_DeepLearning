@@ -1,0 +1,14 @@
+artifact_uri: file:///home/hendrix/Niv5_polytechnique/Deep_learning/TP1/mlruns/0/f2bab09255434e2a9e6456ab57692ec0/artifacts
+end_time: 1760180123829
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: f2bab09255434e2a9e6456ab57692ec0
+run_name: shivering-squid-470
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760178556239
+status: 4
+tags: []
+user_id: hendrix

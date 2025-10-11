@@ -1,0 +1,10 @@
+artifact_location: file:///home/hendrix/Niv5_polytechnique/Deep_learning/TP1/mlruns/0/models/m-bf1d39e8bb8040dca847da5f0fac9726/artifacts
+creation_timestamp: 1760025446869
+experiment_id: '0'
+last_updated_timestamp: 1760025509169
+model_id: m-bf1d39e8bb8040dca847da5f0fac9726
+model_type: null
+name: mnist_model_RMSprop
+source_run_id: 1f748013443d431492e3a469c8b4b183
+status: 2
+status_message: null

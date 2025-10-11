@@ -1,0 +1,20 @@
+artifact_path: file:///home/hendrix/Niv5_polytechnique/Deep_learning/TP1/mlruns/0/models/m-f8a5af9d147d4908934378e405086cfe/artifacts
+flavors:
+  keras:
+    data: data
+    keras_backend: tensorflow
+    keras_version: 3.11.3
+    save_exported_model: false
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.keras
+    python_version: 3.10.12
+mlflow_version: 3.4.0
+model_id: m-f8a5af9d147d4908934378e405086cfe
+model_size_bytes: 3280113
+model_uuid: m-f8a5af9d147d4908934378e405086cfe
+prompts: null
+run_id: c8e1477c84b240eba75115116390129e
+utc_time_created: '2025-10-09 15:53:31.133205'

@@ -1,0 +1,10 @@
+artifact_location: file:///home/hendrix/Niv5_polytechnique/Deep_learning/TP1/mlruns/0/models/m-230b87fb2fe3432087c366162ac069a3/artifacts
+creation_timestamp: 1760021104328
+experiment_id: '0'
+last_updated_timestamp: 1760021154181
+model_id: m-230b87fb2fe3432087c366162ac069a3
+model_type: null
+name: mnist_model
+source_run_id: c5b1dbe410164909abec5c5989c57940
+status: 2
+status_message: null

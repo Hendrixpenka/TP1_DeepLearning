@@ -1,0 +1,14 @@
+artifact_uri: file:///home/hendrix/Niv5_polytechnique/Deep_learning/TP1/mlruns/0/2407a829932f40dca41ca57e852a9d35/artifacts
+end_time: 1760033360064
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 2407a829932f40dca41ca57e852a9d35
+run_name: judicious-cow-175
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760033357361
+status: 4
+tags: []
+user_id: hendrix

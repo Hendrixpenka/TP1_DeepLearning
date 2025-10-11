@@ -1,0 +1,14 @@
+artifact_uri: file:///home/hendrix/Niv5_polytechnique/Deep_learning/TP1/mlruns/0/724327b74b8546cf81964ad6a194de21/artifacts
+end_time: 1759344843689
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 724327b74b8546cf81964ad6a194de21
+run_name: ambitious-bat-926
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1759344815589
+status: 3
+tags: []
+user_id: hendrix

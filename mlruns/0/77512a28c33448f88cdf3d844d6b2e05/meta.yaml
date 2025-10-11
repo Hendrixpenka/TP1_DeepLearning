@@ -1,0 +1,14 @@
+artifact_uri: file:///home/hendrix/Niv5_polytechnique/Deep_learning/TP1/mlruns/0/77512a28c33448f88cdf3d844d6b2e05/artifacts
+end_time: 1760019567452
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 77512a28c33448f88cdf3d844d6b2e05
+run_name: rare-croc-568
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760019440415
+status: 3
+tags: []
+user_id: hendrix

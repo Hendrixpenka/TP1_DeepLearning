@@ -1,0 +1,14 @@
+artifact_uri: file:///home/hendrix/Niv5_polytechnique/Deep_learning/TP1/mlruns/0/1edeb9c368c14eadade6a01b4f40162e/artifacts
+end_time: 1760025833631
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 1edeb9c368c14eadade6a01b4f40162e
+run_name: Adam
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760025593446
+status: 3
+tags: []
+user_id: hendrix

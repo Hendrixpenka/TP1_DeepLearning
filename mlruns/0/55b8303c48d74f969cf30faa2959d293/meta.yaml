@@ -1,0 +1,14 @@
+artifact_uri: file:///home/hendrix/Niv5_polytechnique/Deep_learning/TP1/mlruns/0/55b8303c48d74f969cf30faa2959d293/artifacts
+end_time: 1760022692654
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 55b8303c48d74f969cf30faa2959d293
+run_name: unequaled-vole-569
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760022443622
+status: 3
+tags: []
+user_id: hendrix

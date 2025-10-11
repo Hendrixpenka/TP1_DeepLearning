@@ -1,0 +1,10 @@
+artifact_location: file:///home/hendrix/Niv5_polytechnique/Deep_learning/TP1/mlruns/0/models/m-b140a4b154c04896be8d4c304ff12052/artifacts
+creation_timestamp: 1760027329729
+experiment_id: '0'
+last_updated_timestamp: 1760027414992
+model_id: m-b140a4b154c04896be8d4c304ff12052
+model_type: null
+name: mnist_model_SGD_with_momentum
+source_run_id: de64d06e246047dd8b1ff742afade7aa
+status: 2
+status_message: null

@@ -1,0 +1,14 @@
+artifact_uri: file:///home/hendrix/Niv5_polytechnique/Deep_learning/TP1/mlruns/0/94c7fb744da74b07ad74ca155f22f648/artifacts
+end_time: 1760022808663
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 94c7fb744da74b07ad74ca155f22f648
+run_name: capricious-bass-463
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760022721337
+status: 3
+tags: []
+user_id: hendrix

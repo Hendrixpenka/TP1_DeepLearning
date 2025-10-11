@@ -1,0 +1,10 @@
+artifact_location: file:///home/hendrix/Niv5_polytechnique/Deep_learning/TP1/mlruns/0/models/m-d411835a46b240beb7199b3ff966e7ef/artifacts
+creation_timestamp: 1760027634127
+experiment_id: '0'
+last_updated_timestamp: 1760027646566
+model_id: m-d411835a46b240beb7199b3ff966e7ef
+model_type: null
+name: mnist_model_Adam
+source_run_id: 985bb6d606104d20be1eb1ea170a367b
+status: 2
+status_message: null
