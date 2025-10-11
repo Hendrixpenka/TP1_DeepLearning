@@ -3,11 +3,23 @@ Parfait 🙌 Voici ton **README complet** déjà formaté, prêt à être copié
 ---
 
 ````markdown
-# Projet de Classification MNIST avec Deep Learning
+# Projets Deep Learning - TPs MNIST Classification
 
-Ce projet implémente un réseau de neurones pour la classification des chiffres manuscrits du dataset MNIST en utilisant **TensorFlow/Keras** et **MLflow** pour le suivi des expériences.
+Ce dépôt contient les travaux pratiques (TP1 et TP2) sur la classification d'images MNIST utilisant différentes approches de Deep Learning.
 
-## 📌 Description du Projet
+## 📌 Structure du Projet
+
+Le projet est organisé en deux parties principales :
+
+### TP1 - Classification MNIST basique avec Interface Web
+- `train_model-TP1.py` : Script d'entraînement du modèle de base avec MLflow
+- `app.py` : Serveur web Flask permettant de tester le modèle en direct
+
+### TP2 - Exploration Avancée
+- `train_model-exo1&2_TP2` : Implémentation des exercices 1 et 2
+- `train_model_final-TP2` : Version finale du TP2 avec améliorations
+
+## 📌 Description Détaillée
 
 Le projet consiste en un modèle de deep learning qui permet de reconnaître des chiffres manuscrits (0-9) à partir d'images en niveaux de gris de **28x28 pixels**.  
 Chaque expérience est suivie et loggée avec **MLflow** (paramètres, métriques, artefacts).
@@ -37,10 +49,29 @@ pip install -r requirements.txt
 
 ## 🚀 Utilisation
 
-Pour entraîner le modèle et logger les résultats dans MLflow, exécutez :
+### TP1 - Classification de base et Interface Web
 
+1. Entraînement du modèle :
 ```bash
-python train_model.py
+python train_model-TP1.py
+```
+
+2. Lancement du serveur web pour tester le modèle :
+```bash
+python app.py
+```
+Accédez à l'interface via votre navigateur pour dessiner et classifier des chiffres en temps réel.
+
+### TP2 - Exploration des Variantes
+
+1. Pour exécuter les exercices 1 et 2 :
+```bash
+python train_model-exo1&2_TP2
+```
+
+2. Pour la version finale avec toutes les améliorations :
+```bash
+python train_model_final-TP2
 ```
 
 Le script va :
@@ -81,13 +112,35 @@ Vous pourrez explorer :
 * Batch size : `128`
 * Validation split : `10%`
 
-## 📁 Structure des Fichiers
+## 📁 Structure des Fichiers et Détails
 
-* `train_model.py` : Script principal pour l'entraînement et le logging MLflow
-* `mnist_model.h5` : Modèle entraîné sauvegardé au format HDF5 (legacy)
-* `mnist_model.keras` : Modèle entraîné au format Keras natif (recommandé)
-* `requirements.txt` : Liste des dépendances Python
-* `mlruns/` : Répertoire des expériences MLflow
+### TP1 - Classification de Base
+- `train_model-TP1.py` : Implémente un modèle de base avec :
+  * Architecture : Réseau dense (fully-connected)
+  * Logging MLflow pour le suivi des performances
+  * Sauvegarde du modèle aux formats .h5 et .keras
+  
+- `app.py` : Application web interactive
+  * Interface utilisateur pour dessiner des chiffres
+  * Classification en temps réel
+  * Visualisation des prédictions
+
+### TP2 - Améliorations et Expérimentations
+- `train_model-exo1&2_TP2` : Exercices initiaux
+  * Modifications de l'architecture
+  * Tests de différents hyperparamètres
+  * Comparaison des performances
+
+- `train_model_final-TP2` : Version optimisée
+  * Architecture améliorée
+  * Meilleurs hyperparamètres
+  * Techniques avancées d'optimisation
+
+### Fichiers Générés
+- `mnist_model.h5` : Modèle au format HDF5
+- `mnist_model.keras` : Modèle au format Keras natif
+- `mlruns/` : Logs et métriques MLflow
+- `requirements.txt` : Dépendances du projet
 
 ## ✍️ Auteur
 
